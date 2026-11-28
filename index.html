@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticket2KB Documentation — PII-Safe KB Publisher for Jira &amp; Confluence</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; }
+    nav { padding: 12px 16px; background: #f1f5f9; border-radius: 8px; margin-bottom: 28px; }
+    nav a { margin-right: 18px; color: #0f766e; font-weight: 600; text-decoration: none; }
+    h1, h2, h3 { color: #0f172a; }
+    .badge { display: inline-block; background: #ccfbf1; color: #115e59; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+    .box { border-left: 4px solid #0f766e; background: #f8fafc; padding: 14px 18px; margin: 18px 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">Documentation</a>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./eula.html">Terms / EULA</a>
+    <a href="./support.html">Support &amp; SLA</a>
+  </nav>
+
+  <span class="badge">100% Built on Atlassian Forge • Zero External Data Egress</span>
+  <h1>Ticket2KB: PII-Safe KB Publisher for Jira &amp; Confluence</h1>
+  <p><strong>Ticket2KB</strong> transforms resolved Jira and Jira Service Management (JSM) work items into clean, structured Confluence Knowledge Base drafts or live pages in one click—while automatically redacting customer PII and credentials before publishing.</p>
+
+  <h2>1. Installation &amp; Prerequisites</h2>
+  <ol>
+    <li>Ensure both <strong>Jira / Jira Service Management Cloud</strong> and <strong>Confluence Cloud</strong> are active on your Atlassian site.</li>
+    <li>Install <strong>Ticket2KB: PII-Safe KB Publisher for Jira &amp; Confluence</strong> from the Atlassian Marketplace onto both Jira and Confluence when prompted.</li>
+  </ol>
+
+  <h2>2. Admin Configuration (Optional)</h2>
+  <p>Navigate to <strong>Jira Settings (Gear Icon) &rarr; Apps &rarr; Ticket2KB Settings &amp; PII Guard</strong> to configure organization-wide defaults:</p>
+  <ul>
+    <li><strong>Default Confluence Space:</strong> Pre-selects your team's primary Knowledge Base space.</li>
+    <li><strong>Default Template &amp; Publish Mode:</strong> Choose between <em>Troubleshooting KB Article</em>, <em>How-To Guide</em>, or <em>Blameless Incident Postmortem</em>, and choose whether articles start as safe <strong>Confluence Drafts</strong> or publish live immediately.</li>
+    <li><strong>Active Redaction Detectors:</strong> Toggle built-in detectors for Emails, Phone Numbers, Credit/Debit Cards (Luhn-checked), IPv4 Addresses, IBAN/National IDs, Passwords, and API/Cloud Tokens.</li>
+    <li><strong>Allowlisted Domains:</strong> Add comma-separated internal domains (for example <code>@yourcompany.com</code>) so internal support emails remain visible while customer emails are masked.</li>
+    <li><strong>Custom Regex:</strong> Add an optional custom pattern (for example <code>EMP-\d{5}</code>) to redact organization-specific identifiers.</li>
+  </ul>
+
+  <h2>3. Generating a Knowledge Base Article from an Issue</h2>
+  <ol>
+    <li>Open any Jira or Jira Service Management issue.</li>
+    <li>Click <strong>Ticket2KB — Publish to Confluence</strong> under the issue summary.</li>
+    <li>Confirm the target Confluence Space, Template, and Publish Mode (Draft or Live).</li>
+    <li>Select which resolution comments to include and optionally type summary notes.</li>
+    <li>Inspect the <strong>Sanitized Preview</strong> and redaction badge count, then click <strong>Create Confluence Draft</strong> (or <strong>Publish Live to Confluence</strong>).</li>
+    <li>Ticket2KB creates the formatted Confluence page and automatically attaches a back-link on the Jira issue.</li>
+  </ol>
+
+  <div class="box">
+    <strong>Need Assistance?</strong> Visit our <a href="./support.html">Support &amp; SLA page</a> or email <a href="mailto:fschannel000@gmail.com">fschannel000@gmail.com</a>.
+  </div>
+</body>
+</html>
